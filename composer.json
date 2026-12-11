@@ -47,7 +47,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.1.1",
+        "moox/devtools": "5.2.0",
         "pestphp/pest": "^4.0",
         "orchestra/testbench": "^10.0"
     },
